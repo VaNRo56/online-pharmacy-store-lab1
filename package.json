@@ -1,0 +1,27 @@
+{
+  "name": "online-pharmacy-store-lab1",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №1: онлайн-магазин аптечних товарів з адаптивним інтерфейсом та REST API на Node.js/Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "responsive",
+    "pharmacy",
+    "lab"
+  ],
+  "author": "Student project",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "devDependencies": {},
+  "type": "commonjs"
+}

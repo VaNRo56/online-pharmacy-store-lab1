@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AptekaCare - онлайн-магазин аптечних товарів</title>
+  <meta name="description" content="Адаптивний веб-застосунок онлайн-магазину аптечних товарів на HTML, CSS, JavaScript та Node.js/Express.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrapper">
+      <a class="brand" href="#hero" aria-label="AptekaCare головна сторінка">
+        <span class="brand-mark">+</span>
+        <div>
+          <span class="brand-title">AptekaCare</span>
+          <span class="brand-subtitle">Онлайн-магазин аптечних товарів</span>
+        </div>
+      </a>
+
+      <button class="burger" id="burgerButton" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Основна навігація">
+        <a href="#catalog">Каталог</a>
+        <a href="#benefits">Переваги</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#api">API</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+    </div>
+
+    <nav class="mobile-nav" id="mobileMenu" aria-label="Мобільне меню">
+      <a href="#catalog">Каталог</a>
+      <a href="#benefits">Переваги</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#api">API</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content fade-up">
+          <p class="eyebrow">24/7 онлайн-замовлення</p>
+          <h1>Замовляйте аптечні товари швидко, зручно та без черг</h1>
+          <p class="hero-text">
+            Веб-застосунок демонструє адаптивний інтерфейс онлайн-магазину аптечних товарів,
+            що коректно працює на десктопі, планшеті та смартфоні.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalog">Перейти до каталогу</a>
+            <a class="button button-secondary" href="#api">Перевірити REST API</a>
+          </div>
+          <ul class="hero-points">
+            <li>Адаптивне бургер-меню</li>
+            <li>Сітка товарів на CSS Grid</li>
+            <li>Плавні hover-ефекти та анімації</li>
+          </ul>
+        </div>
+
+        <div class="hero-card fade-up delay-1">
+          <div class="hero-stat">
+            <span class="hero-stat-value">500+</span>
+            <span class="hero-stat-label">позицій у каталозі</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">15 хв</span>
+            <span class="hero-stat-label">середній час підтвердження</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">98%</span>
+            <span class="hero-stat-label">клієнтів задоволені сервісом</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Каталог</p>
+            <h2>Популярні товари аптеки</h2>
+          </div>
+          <input id="searchInput" class="search-input" type="search" placeholder="Пошук товару..." aria-label="Пошук товару">
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="benefits">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Переваги</p>
+          <h2>Що реалізовано у застосунку</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="info-card fade-up">
+            <h3>Семантична структура</h3>
+            <p>Сторінка побудована з використанням тегів header, main, section та footer.</p>
+          </article>
+          <article class="info-card fade-up delay-1">
+            <h3>Адаптивна верстка</h3>
+            <p>CSS Grid та media queries перебудовують контент для різних розмірів екрана.</p>
+          </article>
+          <article class="info-card fade-up delay-2">
+            <h3>Інтерактивність</h3>
+            <p>Меню, пошук товарів, hover-ефекти та анімації покращують досвід користувача.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="delivery">
+      <div class="container delivery-grid">
+        <div>
+          <p class="eyebrow">Доставка</p>
+          <h2>Як працює оформлення замовлення</h2>
+          <ol class="steps-list">
+            <li>Користувач обирає потрібні товари у каталозі.</li>
+            <li>Система показує інформацію про товар та його наявність.</li>
+            <li>Після підтвердження замовлення менеджер зв'язується з клієнтом.</li>
+            <li>Доставка виконується кур'єром або самовивозом з пункту видачі.</li>
+          </ol>
+        </div>
+        <div class="note-card">
+          <h3>Бізнес-правило прикладу</h3>
+          <p>Якщо сума замовлення перевищує 1000 грн, система може показати безкоштовну доставку як маркетингову перевагу.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="api">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">REST API</p>
+            <h2>Маршрути, реалізовані на Node.js + Express</h2>
+          </div>
+        </div>
+
+        <div class="api-grid">
+          <article class="api-card"><strong>GET /api/health</strong><span>Перевірка роботи сервера</span></article>
+          <article class="api-card"><strong>GET /products</strong><span>Отримання списку товарів</span></article>
+          <article class="api-card"><strong>POST /products</strong><span>Додавання нового товару</span></article>
+          <article class="api-card"><strong>PUT /products/:id</strong><span>Оновлення інформації про товар</span></article>
+          <article class="api-card"><strong>DELETE /products/:id</strong><span>Видалення товару</span></article>
+          <article class="api-card"><strong>GET /api/products</strong><span>Отримання товарів для каталогу</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-grid">
+      <div>
+        <h3>AptekaCare</h3>
+        <p>Навчальний веб-застосунок для лабораторної роботи з дисципліни «WEB-орієнтовані технології. Backend розробки».</p>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p>Email: support@apteka-care.local</p>
+        <p>Телефон: +380 (67) 123-45-67</p>
+      </div>
+      <div>
+        <h4>Режим роботи</h4>
+        <p>Пн-Нд: 08:00 - 22:00</p>
+        <p>Онлайн-замовлення: цілодобово</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
